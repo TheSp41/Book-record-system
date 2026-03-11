@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Library Manager</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+
+<header class="main-header">
+
+<div class="header-left">
+<h1>Library Manager</h1>
+<p class="tagline">Organise and track your reading</p>
+</div>
+
+<nav class="header-nav">
+<a href="index.html">Home</a>
+<a href="addBook.html" class="primary-btn">Add Book</a>
+<button id="filter-btn">Filters</button>
+</nav>
+
+</header>
+
+<main>
+
+<section class="book-section">
+
+<h2>Add Book</h2>
+
+<form id="add-book-form">
+
+<label>Title</label>
+<input type="text" name="title" required>
+
+<label>Author</label>
+<input type="text" name="author" required>
+
+<label>Total Pages</label>
+<input type="number" name="pages">
+
+<label>Pages Read</label>
+<input type="number" name="pagesRead">
+
+<button type="submit">Add Book</button>
+
+</form>
+
+</section>
+</main>
+
+<script  type="module" src="../js/addBook.js"></script>
+
+</body>
+</html>

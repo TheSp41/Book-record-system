@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Filtered Books</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+
+<header class="main-header">
+
+<div class="header-left">
+<h1>Filtered Library</h1>
+</div>
+
+<nav class="header-nav">
+<a href="index.html">Back</a>
+</nav>
+
+</header>
+
+<main>
+
+<section class="filter-section">
+
+<label>Status</label>
+
+<select id="status-filter">
+<option value="all">All</option>
+<option value="read">Read</option>
+<option value="unread">Unread</option>
+<option value="reading">Reading</option>
+</select>
+<button id="apply-filter">Apply</button>
+</section>
+<ul id="filtered-book-list">
+<li class="book-header">
+<span>Title</span>
+<span>Author</span>
+<span>Progress</span>
+<span>Status</span>
+</li>
+</ul>
+</main>
+
+<script type="module" src="../js/filter.js"></script>
+
+</body>
+</html>

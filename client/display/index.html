@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Library Manager</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+
+<header class="main-header">
+
+<div class="header-left">
+<h1>Library Manager</h1>
+<p class="tagline">Organise and track your reading</p>
+</div>
+
+<nav class="header-nav">
+<a href="index.html">Home</a>
+<a href="addBook.html" class="primary-btn">Add Book</a>
+<button onclick="window.location.href='filtered.html'">Filters</button>
+</nav>
+
+</header>
+
+<main>
+
+<section class="search-section">
+<input type="text" id="search-input" placeholder="Search books by title or author">
+</section>
+
+<section class="book-section">
+
+<h2>Library</h2>
+
+<ul id="book-list">
+
+
+</ul>
+
+</section>
+
+<section id="stats">
+
+<h2>Library Stats</h2>
+
+<div class="stats-grid">
+
+<a class="stat-card" href="filtered.html?status=all">
+<h3>Total Books</h3>
+<p id="total-books">0</p>
+</a>
+
+<a class="stat-card" href="filtered.html?status=read">
+<h3>Read</h3>
+<p id="read-books">0</p>
+</a>
+
+<a class="stat-card" href="filtered.html?status=unread">
+<h3>Unread</h3>
+<p id="unread-books">0</p>
+</a>
+
+</div>
+</section>
+
+</main>
+
+<script type="module" src="../js/index.js"></script>
+
+</body>
+</html>

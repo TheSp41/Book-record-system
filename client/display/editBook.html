@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edit Book</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+
+<header class="main-header">
+
+<div class="header-left">
+<h1>Edit Book</h1>
+<p class="tagline">Update book information</p>
+</div>
+
+<nav class="header-nav">
+<a href="index.html">Back</a>
+</nav>
+
+</header>
+
+<main class="form-page">
+
+<div class="form-card">
+
+<h2>Update Book</h2>
+
+<form id="edit-book-form">
+
+<label>Title</label>
+<input type="text" name="title">
+
+<label>Author</label>
+<input type="text" name="author">
+
+<label>Total Pages</label>
+<input type="number" name="pages">
+
+<label>Pages Read</label>
+<input type="number" name="pagesRead">
+
+<label class="checkbox-row">
+<input type="checkbox" name="read">
+Finished
+</label>
+
+<button type="submit" class="primary-btn">Update Book</button>
+
+</form>
+
+</div>
+
+</main>
+
+<script type="module" src="../js/editBook.js"></script>
+
+</body>
+</html>
